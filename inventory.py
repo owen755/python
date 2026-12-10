@@ -1,6 +1,6 @@
 class Inventory:
     def __init__(self):
-        # Dictionary mapping item_id -> {"item_name": ..., "stock_count": ..., "price": ...}
+       
         self.items = {}
 
     def add_item(self, item_id, item_name, stock_count, price):
