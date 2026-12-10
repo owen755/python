@@ -53,7 +53,7 @@ inventory.check_item_details("I102")
 
 
 inventory.update_item("I101", stock_count=20, price=17.50)
-inventory.update_item("I102", stock_count=8)  # Updates stock only, keeps existing price
+inventory.update_item("I102", stock_count=8)  
 
 
 inventory.check_item_details("I101")
